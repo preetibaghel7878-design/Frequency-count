@@ -1,0 +1,11 @@
+# count the number of specific letter 
+a=list(eval(input("enter a list:")))
+e=int(input("enter the list which frequency ti be checked"))
+c=0
+for i in a:
+	if i ==e:
+		c+=1
+	else:
+		continue
+print("the frequency of the give element",c)
+
